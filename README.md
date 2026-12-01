@@ -513,5 +513,4 @@ In the future, Generative AI may become more efficient and useful across many in
 
 A structured report on the fundamentals of Generative AI and Large Language Models was prepared. It covers foundational concepts, major architectures, LLM training and generation, applications, limitations, scaling and future trends, supported by original explanatory diagrams.
 
-> **Note:** This repository contains a literature-based educational report. It does not claim that a live benchmark or hands-on comparison of commercial LLMs has been performed.
 
